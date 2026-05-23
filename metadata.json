@@ -1,0 +1,6 @@
+{
+  "name": "NewsNow",
+  "description": "实时新闻聚合阅读器，汇集全球热点新闻，提供优雅的阅读体验。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
